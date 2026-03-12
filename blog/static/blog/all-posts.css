@@ -1,0 +1,67 @@
+body {
+    background-color: #e8f1ff; /* changed to light blue background */
+  }
+  
+  #main-navigation {
+    background-color: #1e3c72; /* changed from purple to blue */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  }
+  
+  #all-posts {
+    margin: 7rem auto;
+    width: 90%;
+    max-width: 60rem;
+  }
+  
+  #all-posts h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #1e3c72; /* changed to match theme */
+    margin: 3rem 0;
+  }
+  
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .post img {
+    width: 7rem;
+    height: 7rem;
+    object-fit: cover;
+    border-radius: 50%; /* makes it look like DP */
+    display: block;
+    margin: 1rem auto;
+  }
+  
+  .post {
+    height: 22rem;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 13px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    border: 2px solid #d6e4ff;   /* adds visible boundary */
+    transition: all 0.3s ease;
+  }
+  
+  .post:hover {
+    border-color: #1e3c72;       /* border becomes blue */
+    background-color: #f2f6ff;   /* light blue highlight */
+    transform: translateY(-5px); /* card lift effect */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .post a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .post p {
+    font-size: 0.85rem;
+  }

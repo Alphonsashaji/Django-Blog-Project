@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+  My Blog
+{% endblock %}
+
+{% block css_files %}
+  <link rel="stylesheet" href="{% static "blog/index.css" %}" />
+{% endblock %}
+
+{% block content %}
+
+<section id="welcome">
+    <header>
+        <img src="{% static "blog/images/Alpha.jpg" %}" alt="Alphonsa - The Author of this Blog" />
+        <h2>WELCOME TO MY BLOG</h2>
+    </header>
+    <p>
+        Hi, I'm Alphonsa! I enjoy learning about technology, programming
+and data analytics. This blog is where I share my learning journey,
+ideas, experiences and the things that inspire me along the way.
+    </p>
+</section>
+
+<section id="latest-posts">
+    <h2>My Latest Thoughts</h2>
+
+    <ul>
+        {% for post in posts %}
+            {% include "blog/includes/post.html" %}
+        {% endfor %}
+    </ul>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I enjoy learning and growing in the field of technology,
+        especially in programming and data analytics. I like building
+        projects and exploring how data can be used to discover
+        meaningful insights.
+    </p>
+
+    <p>
+        At the same time, I believe life is about experiences beyond work.
+        I dream of traveling to new places, meeting people from different
+        cultures and exploring the world one place at a time.
+    </p>
+
+    <p>
+        Through this blog, I hope to share both my technical learning
+        journey and the inspirations that shape my perspective on life.
+    </p>
+</section>
+
+{% endblock %} exploring how ideas can be turned into real projects.
+        This blog is where I share my journey of learning, creating
+        and discovering new things along the way.
